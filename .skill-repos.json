@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "Use when the user needs Excel数据匹配、批量名称映射、主键回填、多字段联合匹配、去重核对、覆盖率统计、未匹配清单或规则迭代修正 across Excel, CSV, or dataframes by names, codes, departments, product specs, or rule tables."
+}
